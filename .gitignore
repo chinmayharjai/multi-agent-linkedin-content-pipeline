@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+logs/*.log
+
+# Secrets & credentials
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# Editor / tooling / agent
+.claude/
+CLAUDE.md.local
+.pytest_cache/
+.idea/
+.vscode/
